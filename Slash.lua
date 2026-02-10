@@ -26,13 +26,15 @@ SlashCmdList["HBRM"] = function(msg)
         print(L.MODE_RAID)
 
     elseif msg == "status" then
-        local master, rule, group, effect = HBRM:GetStatus()
-        print("|cffffff00" .. L.STATUS_TITLE .. "|r")
-        print(L.STATUS_MODE   .. ": " .. L["MODE_" .. master:upper()])
-        print(L.STATUS_RULE   .. ": " .. L["RULE_" .. rule:upper()])
-        print(L.STATUS_GROUP  .. ": " .. L["GROUP_" .. group:upper()])
-        print(L.STATUS_EFFECT .. ": " .. L["EFFECT_" .. effect:upper()])
-        return
+    local s = HBRM:GetStatus()
+
+    print("|cffffff00HideBlizzardRaidManager|r")
+    print(L.STATUS_MODE   .. ": " .. L["MODE_"   .. s.master:upper()])
+    print(L.STATUS_RULE   .. ": " .. L["RULE_"   .. s.rule:upper()])
+    print(L.STATUS_GROUP  .. ": " .. L["GROUP_"  .. s.group:upper()])
+    print(L.STATUS_EFFECT .. ": " .. L["EFFECT_" .. s.effect:upper()])
+    return
+
 
     else
         print(L.TITLE)
