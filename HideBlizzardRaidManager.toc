@@ -1,8 +1,8 @@
-## Interface: 120000,120001
+## Interface: 120107
 ## Title: Hide Blizzard Raid Manager
 ## Notes: Toggle Compact Party/Raid Manager
 ## Author: uuid85634
-## Version: 1.0
+## Version: 1.2
 ## SavedVariables: HideBlizzardRaidManagerDB
 ##Localization supported: enUS (default), zhCN, zhTW
 
